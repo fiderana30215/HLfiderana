@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="600" height="420" fill="#e6ece2"/>
+  <circle cx="90" cy="330" r="140" fill="#7a9e5b" opacity=".2"/><circle cx="530" cy="80" r="110" fill="#c9a26b" opacity=".25"/>
+  <rect x="182" y="28" width="236" height="440" rx="38" fill="#1a1a1a"/><rect x="192" y="38" width="216" height="430" rx="29" fill="#1f2a1d"/>
+  <rect x="264" y="46" width="72" height="17" rx="8.5" fill="#1a1a1a"/>
+  <text x="300" y="92" font-size="18" font-weight="800" fill="#fff" text-anchor="middle" letter-spacing="3">BLOOM</text>
+  <!-- Plante -->
+  <path d="M300 285V190" stroke="#8fbf6a" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <g fill="#7a9e5b"><path d="M298 236c-52 4-72-28-70-52 40-6 70 14 70 52z"/><path d="M302 215c48 2 70-30 68-56-40-4-68 18-68 56z"/></g>
+  <g fill="#9ccf74"><path d="M299 192c-34-14-40-48-26-68 28 14 40 38 26 68z"/><path d="M300 270c26-2 48-18 48-42-28-2-48 14-48 42z"/></g>
+  <path d="M262 282h76l-10 44h-56z" fill="#c9a26b"/><rect x="256" y="274" width="88" height="14" rx="5" fill="#a98152"/>
+  <!-- Cadre de détection -->
+  <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M213 140v-30h30M387 140v-30h-30M213 312v30h30M387 312v30h-30"/></g>
+  <rect x="214" y="224" width="172" height="2.5" fill="#c9f29b" opacity=".8"/>
+  <rect x="206" y="358" width="188" height="80" rx="16" fill="#fff"/>
+  <circle cx="232" cy="386" r="13" fill="#7a9e5b"/><path d="M226 386l5 5 8-9" stroke="#fff" stroke-width="3" fill="none"/>
+  <text x="254" y="383" font-size="13" font-weight="800" fill="#1a1a1a">Plante détectée</text>
+  <text x="254" y="399" font-size="11" fill="#777">Analyse par IA</text>
+  <g fill="#fff"><rect x="426" y="176" width="132" height="42" rx="21"/><rect x="42" y="132" width="132" height="42" rx="21"/></g>
+  <g font-size="13" font-weight="700" fill="#3e2a0e" text-anchor="middle"><text x="492" y="202">Appareil photo</text><text x="108" y="158">Intelligence IA</text></g>
+</svg>

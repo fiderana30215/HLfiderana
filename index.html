@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HL Fiderana — Développeur Fullstack</title>
+  <meta name="description" content="Portfolio de HL Fiderana, développeur fullstack : applications web, API et interfaces modernes.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <a href="#accueil" class="logo">
+      <img src="assets/favicon.svg" alt="" width="50" height="50">
+      <span>HL Fiderana</span>
+    </a>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="menu" id="menu" aria-label="Navigation principale">
+      <ul>
+        <li class="has-sub">
+          <a href="#accueil">Accueil</a>
+          <ul class="sub">
+            <li><a href="#accueil">Présentation</a></li>
+            <li><a href="#apropos">Qui suis-je</a></li>
+          </ul>
+        </li>
+        <li><a href="#apropos">À propos</a></li>
+        <li class="has-sub">
+          <a href="#services">Services</a>
+          <ul class="sub">
+            <li><a href="#services">Front-end</a></li>
+            <li><a href="#services">Back-end</a></li>
+            <li><a href="#services">Base de données &amp; DevOps</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <a href="#projets">Projets</a>
+          <ul class="sub">
+            <li><a href="#projet-1">UAZConnect</a></li>
+            <li><a href="#projet-2">BLOOM</a></li>
+            <li><a href="#projet-3">Sites vitrines</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <a href="#blog">Blog</a>
+          <ul class="sub">
+            <li><a href="#blog">Derniers articles</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="assets/CV-HL-Fiderana.pdf" download class="btn btn-dark cv" id="cvBtn" aria-label="Télécharger CV"><span class="cv-long">Télécharger&nbsp;</span>CV</a>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="accueil">
+      <h1 class="sr-only">HL Fiderana, développeur fullstack</h1>
+
+      <svg class="hero-art" viewBox="0 0 1440 813" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+        <!-- Formes décoratives (nuance claire : le titre sombre reste lisible) -->
+        <g class="shapes" fill="#c9a26b">
+          <rect x="497" y="342" width="45" height="640"/>
+          <rect x="497" y="342" width="92" height="36"/>
+          <polygon points="313,475 415,373 514,472 412,574"/>
+          <polygon points="344,710 477,577 544,644 411,777"/>
+        </g>
+        <!-- Ligne 1 : derrière la photo -->
+        <g class="line1">
+          <text class="big" x="85" y="378" textLength="462" lengthAdjust="spacingAndGlyphs">FULL</text>
+          <text class="big" x="845" y="378" textLength="510" lengthAdjust="spacingAndGlyphs">STACK</text>
+        </g>
+        <!-- Photo -->
+        <defs>
+          <radialGradient id="lensSoft"><stop offset=".62" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+          <mask id="heroReveal" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="813"><circle id="heroLens" r="0" fill="url(#lensSoft)"/></mask>
+        </defs>
+        <g class="portrait">
+          <image id="photoHero" href="assets/photo-hero.png" x="425" y="54" width="570" height="760" preserveAspectRatio="xMidYMax meet"/>
+          <!-- Version couleur, visible seulement sous le curseur -->
+          <image id="photoHeroColor" data-src="assets/photo-hero-color.png" mask="url(#heroReveal)" x="425" y="54" width="570" height="760" preserveAspectRatio="xMidYMax meet"/>
+        </g>
+        <!-- Ligne 2 : devant la photo, centre en contour -->
+        <text class="big line2" x="100" y="615" textLength="1240" lengthAdjust="spacingAndGlyphs"><tspan>DÉV</tspan><tspan class="outline">ELOPP</tspan><tspan>EUR</tspan></text>
+      </svg>
+
+      <a href="#apropos" class="scroll-badge" aria-label="Défiler vers la section À propos">
+        <svg class="ring" viewBox="0 0 184 184" aria-hidden="true">
+          <defs>
+            <path id="circlePath" d="M92,92 m-68,0 a68,68 0 1,1 136,0 a68,68 0 1,1 -136,0"/>
+          </defs>
+          <text><textPath href="#circlePath" textLength="422" lengthAdjust="spacing">DÉFILEZ VERS LE BAS . DÉFILEZ .</textPath></text>
+        </svg>
+        <span class="core">
+          <svg viewBox="0 0 24 36" width="28" height="42" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="32" rx="10" fill="none" stroke="#fff" stroke-width="2.5"/>
+            <line class="wheel" x1="12" y1="9" x2="12" y2="15" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+      </a>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="about" id="apropos">
+      <div class="about-inner">
+        <div class="about-text">
+          <p class="hello">BONJOUR</p>
+          <h2>JE SUIS FIDERANA</h2>
+          <p class="lead">Développeur fullstack passionné, je conçois des applications web complètes et performantes. Du design de l'interface à la base de données, je transforme vos idées en produits fiables, intuitifs et élégants.</p>
+
+          <ul class="stats">
+            <li><i class="check" aria-hidden="true"></i><strong data-count="3">3+</strong><span>Projets réalisés</span></li>
+            <li><i class="check" aria-hidden="true"></i><strong data-count="15" data-suffix="">15</strong><span>Technologies</span></li>
+            <li><i class="check" aria-hidden="true"></i><strong data-count="3" data-suffix="">3</strong><span>Langues parlées</span></li>
+          </ul>
+        </div>
+
+        <div class="about-visual">
+          <div class="checker" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="stripes" aria-hidden="true"></div>
+          <svg class="doodle doodle-top" viewBox="0 0 60 70" aria-hidden="true">
+            <path d="M8 30 L24 6" stroke="#fff"/>
+            <path d="M22 44 L48 28" stroke="#c9a26b"/>
+            <path d="M28 60 Q40 56 54 59" stroke="#fff"/>
+          </svg>
+          <div class="about-photo">
+            <img id="photoAbout" src="assets/photo-about.png" width="1117" height="1408" alt="HL Fiderana debout à son bureau, devant son ordinateur portable">
+            <img id="photoAboutColor" data-src="assets/photo-about-color.png" width="1117" height="1408" alt="" aria-hidden="true">
+          </div>
+          <svg class="doodle doodle-wave" viewBox="0 0 120 60" aria-hidden="true">
+            <path d="M6 24 C30 -2 50 38 78 16 S108 8 114 4" stroke="#fff"/>
+            <path d="M6 38 C30 14 52 52 80 30 S108 22 116 8" stroke="#c9a26b"/>
+            <path d="M12 52 C34 32 54 62 82 44" stroke="#fff"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section class="section projects liquid" id="projets">
+      <div class="orbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <h2 class="title">Projets en vedette</h2>
+
+      <div class="wrap">
+        <article class="project glass" id="projet-1">
+          <div class="shot"><img src="assets/project-uazconnect.svg" alt="Illustration de l'application mobile UAZConnect : fil d'actualité et portefeuille"></div>
+          <div class="info">
+            <span class="tag">Application mobile</span>
+            <h3>UAZConnect - Réseau universitaire</h3>
+            <p>Réseau social universitaire associé à un portefeuille électronique universitaire.</p>
+            <a href="#contact" class="arrow" aria-label="Me contacter au sujet de UAZConnect">→</a>
+          </div>
+        </article>
+
+        <article class="project glass" id="projet-2">
+          <div class="shot"><img src="assets/project-bloom.svg" alt="Illustration de BLOOM : détection d’une plante avec l’appareil photo"></div>
+          <div class="info">
+            <span class="tag">Intelligence artificielle</span>
+            <h3>BLOOM - Détecteur de plantes</h3>
+            <p>Détection de plantes à partir d'un appareil photo grâce à l'intelligence artificielle.</p>
+            <a href="#contact" class="arrow" aria-label="Me contacter au sujet de BLOOM">→</a>
+          </div>
+        </article>
+
+        <article class="project glass" id="projet-3">
+          <div class="shot"><img src="assets/project-vitrines.svg" alt="Illustration d'un site vitrine pour un hôtel"></div>
+          <div class="info">
+            <span class="tag">Web</span>
+            <h3>Sites vitrines - Hôtels et commerces</h3>
+            <p>Conception de sites vitrines pour des hôtels, des vendeurs et d'autres activités.</p>
+            <a href="#contact" class="arrow" aria-label="Me contacter au sujet de Sites vitrines">→</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <h2 class="title">Mes services</h2>
+      <div class="wrap grid">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Front-end</h3>
+          <p>Interfaces rapides, accessibles et responsives, fidèles à vos maquettes.</p>
+          <ul class="chips"><li>HTML / CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li></ul>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Back-end</h3>
+          <p>API REST robustes, authentification sécurisée et logique métier maintenable.</p>
+          <ul class="chips"><li>Node.js</li><li>Express</li><li>PHP</li><li>Laravel</li><li>API REST</li></ul>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Base de données &amp; DevOps</h3>
+          <p>Modélisation des données, déploiement continu et mise en production sereine.</p>
+          <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Docker</li><li>Git</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ BLOG ============ -->
+    <section class="section blog liquid" id="blog">
+      <div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h2 class="title">Blog</h2>
+      <div class="wrap grid">
+        <article class="card post glass">
+          <span class="tag">API</span>
+          <h3>Concevoir une API REST claire et durable</h3>
+          <p>Nommage, codes de statut et versionnage : les bases qui évitent les mauvaises surprises.</p>
+        </article>
+        <article class="card post glass">
+          <span class="tag">React</span>
+          <h3>Organiser un projet React qui grandit</h3>
+          <p>Une structure par fonctionnalité pour garder un code lisible au fil des mois.</p>
+        </article>
+        <article class="card post glass">
+          <span class="tag">DevOps</span>
+          <h3>Déployer avec Docker sans stress</h3>
+          <p>Des images légères et un environnement identique du poste local à la production.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact liquid" id="contact">
+      <div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wrap contact-inner">
+        <div class="glass">
+          <p class="hello">CONTACT</p>
+          <h2>TRAVAILLONS ENSEMBLE</h2>
+          <p class="lead">Un projet en tête ? Écrivez-moi, je vous réponds rapidement.</p>
+          <p class="mail"><a id="mailLink" href="mailto:fiderana34@gmail.com">fiderana34@gmail.com</a></p>
+          <ul class="coords">
+            <li><a href="tel:+261348429933">+261 34 84 299 33</a></li>
+            <li><a href="https://github.com/fiderana30215" target="_blank" rel="noopener">GitHub : fiderana30215</a></li>
+            <li>Antsirabe, Madagascar</li>
+          </ul>
+        </div>
+        <form id="contactForm" class="glass">
+          <label>Nom<input type="text" name="nom" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn btn-accent">Envoyer le message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> HL Fiderana — Développeur Fullstack</p>
+    <a href="#accueil">Retour en haut ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+  <script src="assets/photo-masks.js"></script>
+  <script src="flame.js"></script>
+  <script src="cursor.js"></script>
+</body>
+</html>

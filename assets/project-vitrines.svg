@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="600" height="420" fill="#efe7dc"/>
+  <rect x="32" y="32" width="536" height="420" rx="16" fill="#fff"/>
+  <g fill="#d8cfc2"><circle cx="54" cy="54" r="5"/><circle cx="72" cy="54" r="5"/><circle cx="90" cy="54" r="5"/></g>
+  <rect x="150" y="45" width="300" height="18" rx="9" fill="#f1ece5"/>
+  <text x="52" y="100" font-size="16" font-weight="800" fill="#3e2a0e">Votre Hôtel</text>
+  <g fill="#d8cfc2"><rect x="300" y="91" width="44" height="7" rx="3.5"/><rect x="362" y="91" width="44" height="7" rx="3.5"/><rect x="424" y="91" width="44" height="7" rx="3.5"/></g>
+  <rect x="486" y="83" width="62" height="23" rx="11.5" fill="#3e2a0e"/><text x="517" y="99" font-size="11" fill="#fff" text-anchor="middle">Réserver</text>
+  <rect x="52" y="118" width="496" height="168" rx="12" fill="#3e2a0e"/>
+  <circle cx="462" cy="165" r="22" fill="#f3d9a8"/>
+  <path d="M52 262l96-62 78 46 92-70 112 82 118-48v64a12 12 0 0 1-12 12H64a12 12 0 0 1-12-12z" fill="#6b4a1c"/>
+  <path d="M330 286v-62l44-30 44 30v62z" fill="#c9a26b"/><g fill="#3e2a0e"><rect x="346" y="236" width="14" height="16"/><rect x="388" y="236" width="14" height="16"/><rect x="366" y="260" width="16" height="26"/></g>
+  <text x="76" y="166" font-size="24" font-weight="800" fill="#fff">Bienvenue chez nous</text>
+  <text x="76" y="190" font-size="12" fill="#e8d9c0">Chambres, services et contact</text>
+  <g fill="#f6f1ea"><rect x="52" y="302" width="154" height="130" rx="10"/><rect x="223" y="302" width="154" height="130" rx="10"/><rect x="394" y="302" width="154" height="130" rx="10"/></g>
+  <g fill="#c9a26b"><rect x="62" y="312" width="134" height="56" rx="7"/><rect x="233" y="312" width="134" height="56" rx="7" fill="#a98152"/><rect x="404" y="312" width="134" height="56" rx="7"/></g>
+  <g font-size="12" font-weight="700" fill="#1a1a1a"><text x="64" y="388">Chambres</text><text x="235" y="388">Restaurant</text><text x="406" y="388">Boutique</text></g>
+  <g fill="#cfc6ba"><rect x="64" y="397" width="102" height="6" rx="3"/><rect x="235" y="397" width="86" height="6" rx="3"/><rect x="406" y="397" width="112" height="6" rx="3"/></g>
+</svg>
